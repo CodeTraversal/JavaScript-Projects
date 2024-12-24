@@ -67,4 +67,25 @@
       opacity: 1;
     }
   }
+
+
+/* General Reset */
+body, html {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    height: 100vh;
+    overflow: hidden;
+  }
+  
+  /* Root element styling */
+  #root {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    color: #ffffff;
+  }
   
