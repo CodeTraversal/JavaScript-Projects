@@ -1,0 +1,8 @@
+A simple and responsive To-Do List app built with HTML, CSS, and JavaScript, allowing users to add, delete, and manage their daily tasks.
+✨ Features
+✅ Add new tasks
+✅ Mark tasks as completed
+✅ Delete tasks individually
+✅ Clear all tasks
+✅ Data stored in local storage (optional, if you’ve added this)
+✅ Responsive UI for mobile and desktop
